@@ -7,7 +7,7 @@
   "pnlCycle": -55.98,
   "pnlPercent": -100.0,
   "openPositions": 0,
-  "timestamp": "2026-12-12T15:30:16.912562",
+  "timestamp": "2026-12-13T05:33:46.610254",
   "btc": {
     "price": 0,
     "change": 0
@@ -133,7 +133,7 @@
       "capital": 35.82
     },
     {
-      "date": "12/12",
+      "date": "13/12",
       "capital": 0.0
     }
   ]
