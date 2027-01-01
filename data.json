@@ -7,75 +7,14 @@
   "pnlCycle": -55.98,
   "pnlPercent": -100.0,
   "openPositions": 0,
-  "timestamp": "2027-01-01T08:00:04.779614",
+  "timestamp": "2027-01-01T21:14:26.326874",
   "btc": {
-    "price": 49412.6,
-    "change": 0.0
+    "price": 0,
+    "change": 0
   },
   "positions": [],
   "lastTrades": [],
-  "watchCoins": [
-    {
-      "symbol": "KAIAUSDT",
-      "price": 0.02527,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "FLUIDUSDT",
-      "price": 1.311,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "VETUSDT",
-      "price": 0.00388,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "SUSHIUSDT",
-      "price": 0.1321,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "CFGUSDT",
-      "price": 0.05876,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "PEOPLEUSDT",
-      "price": 0.004422,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "VELOUSDT",
-      "price": 0.001268,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "IOTAUSDT",
-      "price": 0.02253,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "MUUSDT",
-      "price": 684.01,
-      "change": 0.0,
-      "signal": "\u2014"
-    },
-    {
-      "symbol": "POWERUSDT",
-      "price": 0.09732,
-      "change": 0.0,
-      "signal": "\u2014"
-    }
-  ],
+  "watchCoins": [],
   "capitalHistory": [
     {
       "date": "04/05",
